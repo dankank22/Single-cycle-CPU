@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at ID_EX_r2.sv(11): object "ReadData1" differs only in case from object "readdata1" in the same scope File: C:/Users/ankit/Downloads/lab4_SparshDadhichAnkithTunuguntla/lab4SparshDadhich/ID_EX_r2.sv Line: 11
+Info (10281): Verilog HDL Declaration information at ID_EX_r2.sv(12): object "ReadData2" differs only in case from object "readdata2" in the same scope File: C:/Users/ankit/Downloads/lab4_SparshDadhichAnkithTunuguntla/lab4SparshDadhich/ID_EX_r2.sv Line: 12
