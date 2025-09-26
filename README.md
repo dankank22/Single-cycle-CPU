@@ -68,21 +68,5 @@ The CPU is built using **synthesizable SystemVerilog RTL** components, supportin
 
 ---
 
-## Simulation
-
-- Simulate using tools like **ModelSim**, **Vivado**, or **Verilator**  
-- Instruction memory should be initialized with valid ARM assembly instructions (converted to binary)  
-- Output register values can be observed at the end of execution  
-- Ensure memory-mapped locations and initial PC are correctly configured  
-
----
-
-## Future Work
-
-- Add support for more branch types and branch prediction  
-- Integrate exception and interrupt handling  
-- Extend testbench with full validation suite  
-- Explore out-of-order or superscalar execution  
-
----
+Simulated through ModelSim
 
